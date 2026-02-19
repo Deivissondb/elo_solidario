@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "316368268889",
+    "project_id": "elo-solidario",
+    "storage_bucket": "elo-solidario.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:316368268889:android:461e95932c1cba97d9cb48",
+        "android_client_info": {
+          "package_name": "com.example.elo_solidario"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFU4Nk6sF9HvZurBVuzK4Gr84a9FYCGH0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
