@@ -1,17 +1,58 @@
-# elo_solidario
+# Elo Solidário
 
-A new Flutter project.
+Base de um aplicativo Flutter para conectar pessoas a iniciativas de doação, com autenticação, estrutura modular e organização pensada para evolução do produto.
 
-## Getting Started
+## Estado do projeto
 
-This project is a starting point for a Flutter application.
+Projeto em desenvolvimento. A base atual concentra autenticação, navegação, configuração do Firebase e a modelagem inicial do domínio de doações.
 
-A few resources to get you started if this is your first Flutter project:
+## Funcionalidades e estrutura
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Login e cadastro de usuários
+- Firebase Authentication
+- Cloud Firestore
+- Navegação declarativa com GoRouter
+- Gerenciamento de estado com Riverpod
+- Separação por features
+- Entidades, modelos, repositórios e casos de uso para doações
+- Configuração de ambiente/flavor do aplicativo
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tecnologias
+
+- Flutter e Dart
+- Firebase Core, Auth e Cloud Firestore
+- Riverpod
+- GoRouter
+- UUID
+
+## Arquitetura
+
+```text
+lib/
+  flavors/
+  src/
+    features/
+      auth/
+      donations/
+        data/
+        domain/
+    shared/
+```
+
+A organização separa apresentação, domínio e dados para facilitar manutenção, testes e crescimento das funcionalidades.
+
+## Como executar
+
+Pré-requisitos: Flutter instalado e um projeto Firebase configurado para as plataformas desejadas.
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Próximos passos
+
+- Fluxo completo de criação e acompanhamento de doações
+- Listagem e filtros de campanhas
+- Testes unitários e de widget
+- Capturas de tela e demonstração do aplicativo
